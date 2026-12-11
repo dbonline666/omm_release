@@ -681,6 +681,17 @@
         "omm_win_amd64": "fe870708f793593541a0d9998b0928928038fa358a47024410f536620f4fbf2c",
         "omm_win_arm64": "4f382ee83c571ef3fcca862eed65d4a0ca5a59a43598425c78e0dca22d2e9160"
       }
+    },
+    "v2.6.303": {
+      "support": true,
+      "files": {
+        "omm_linux_amd64": "79d905e61be01d09a2930615a5fa98698a31107a10095294ff20e78e2d91f5a4",
+        "omm_linux_arm64": "4943acc169bbbe7964ee6804e18ff9e1b8a815ea158548c22459d3b94d55aa8f",
+        "omm_darwin_amd64": "20a70e16ea38da4775823e0695889c22e481998643a4df0808f7bec99519c623",
+        "omm_darwin_arm64": "02ffd73117300809b8d4c63092676189df14f2fe11b57a8fdd1a2ee7c10a25a0",
+        "omm_win_amd64": "974e29932f54ed6a7bdaa04be152754512872f50cdbc8c5465cc6487f13ec847",
+        "omm_win_arm64": "7e06bee53d80a0a9e0cd6c1abf154339aa598b3defaf2c6ec6a12b7208a2434f"
+      }
     }
   },
   "signature": null
